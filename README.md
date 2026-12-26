@@ -53,11 +53,7 @@ Um teste de reconstrução: refazer, do zero, a primeira seção (hero) de um si
 | Retorno após uma varredura do mouse | 1,94 s | 1,90 s |
 | Deslocamento com o mouse lento | 0,84 | 0,81 |
 
-Detalhes e limites em [`docs/report.md`](docs/report.md) e [`docs/spec.md`](docs/spec.md).
-
-<img src="docs/motion-final.png" alt="Comparação quadro a quadro: referência à esquerda e clone à direita" width="100%">
-
-<sub>Referência à esquerda, clone à direita, nos mesmos instantes.</sub>
+A cena 3D não busca bater pixel a pixel: peças, materiais e física foram recriados do zero, então o que se compara ali é tamanho, cor e ritmo de movimento.
 
 ## ◆ Estrutura
 
@@ -83,6 +79,6 @@ Precisa de internet, porque o three.js r158 e a fonte Inter Tight vêm de CDN. O
 
 <div align="center">
 
-<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.github.io/portfolio/">Portfólio</a></sub>
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.vercel.app/">Portfólio</a></sub>
 
 </div>
